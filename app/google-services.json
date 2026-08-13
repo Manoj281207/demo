@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "950360645593",
+    "project_id": "campus-library-5332f",
+    "storage_bucket": "campus-library-5332f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:950360645593:android:706cda5a6a0ae45beec3c8",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "950360645593-elo9gc29d12jhqd1osj35qhc68imt4k1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDclNuPW7wwn8iw5fAGWvc9x6R8Bjr-XqI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "950360645593-elo9gc29d12jhqd1osj35qhc68imt4k1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
